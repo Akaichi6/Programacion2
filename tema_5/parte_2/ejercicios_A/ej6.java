@@ -5,12 +5,12 @@ import java.util.Scanner;
 public class ej6 {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
-        int negativo=0;
+        boolean negativo= false ;
         for (int i = 0; i <100; i++) {
             System.out.print("Introduce un número: ");
             int num = sc.nextInt();
             if ( num < 0){
-                negativo++;
+                negativo = true;
             }
         }
         System.out.println("Numeros negativos: "+negativo);

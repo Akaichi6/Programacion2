@@ -13,7 +13,7 @@ public class ej5 {
         }
         int factorial = 1;
         for (int i = 1; i <= n; i++) {
-            factorial *= i; // Multiplica y acumula el resultado
+            factorial *= i;
         }
         System.out.println("resultdo:"+ factorial);
     }
