@@ -16,11 +16,11 @@ public class ej8 {
         }
 
         for(int i=n1;i<=n2;i++){
-                System.out.print(i+" -");
+                System.out.print(i+" - ");
             if(i%2==0){
                 contador++;
             }
         }
-        System.out.println("\tLa cantidad de pares es: " +contador);
+        System.out.println("\t\nLa cantidad de pares es: " +contador);
     }
 }
