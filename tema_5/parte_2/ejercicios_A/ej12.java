@@ -11,6 +11,11 @@ public class ej12 {
         int potencia = sc.nextInt();
         int resultado = 1;
 
+        while (potencia<0){
+            System.out.println("La potencia no puede ser negativa, introduce de nuevo la pootencia:");
+            potencia = sc.nextInt();
+        }
+
         for (int i = 0; i < potencia; i++) {
            resultado *= base;
             System.out.println(resultado);

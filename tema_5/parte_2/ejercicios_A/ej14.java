@@ -44,7 +44,6 @@ public class ej14 {
                 dinero -= 5;
                 billetes5++;
             }
-
         }
         System.out.println("Billetes de 500: "+billetes500);
         System.out.println("Billetes de 200: "+billetes200);

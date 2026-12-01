@@ -9,6 +9,7 @@ public class ej1 {
         String palabra = sc.nextLine().trim().toLowerCase();
 
         int longitud = palabra.length();
+        longitud = longitud/2;
 
         for (int i = 0; i<longitud; i++){
             System.out.println(palabra);
