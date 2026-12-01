@@ -16,14 +16,15 @@ public class ej11 {
             numero = sc.nextInt();
             if (numero > numero_anterior) {
                 numerosValidos++;
+                numero_anterior = numero;
             }else if (numero ==0) {
                 intento--;
+                numero_anterior = numero;
             }else {
                 numerosInvalidos++;
                 System.out.println("Fallo! Errores "+numerosInvalidos);
                 intento--;
             }
-             numero_anterior = numero;
             intento++;
         } while (numero != 0);
         System.out.println("-----------------------------");
