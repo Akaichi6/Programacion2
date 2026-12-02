@@ -18,7 +18,6 @@ public class ej11 {
                 numerosValidos++;
                 numero_anterior = numero;
             }else if (numero ==0) {
-                intento--;
                 numero_anterior = numero;
             }else {
                 numerosInvalidos++;
