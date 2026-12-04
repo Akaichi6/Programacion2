@@ -5,13 +5,10 @@ import java.util.Scanner;
 public class ej16 {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
-
         int dia1 = 0, dia2 = 0;
         int hora1 = 0, hora2 = 0;
         String nombreDia1 = "", nombreDia2 = "";
         boolean datosCorrectos = false;
-
-        // Bucle para repetir si los días no son correctos
         while (!datosCorrectos) {
             System.out.print("Introduce primer día: ");
             String inputDia1 = sc.next().toLowerCase();
