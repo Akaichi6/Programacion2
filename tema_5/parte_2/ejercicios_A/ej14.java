@@ -45,12 +45,25 @@ public class ej14 {
                 billetes5++;
             }
         }
-        System.out.println("Billetes de 500: "+billetes500);
-        System.out.println("Billetes de 200: "+billetes200);
-        System.out.println("Billetes de 100: "+billetes100);
-        System.out.println("Billetes de 50: "+billetes50);
-        System.out.println("Billetes de 20: "+billetes20);
-        System.out.println("Billetes de 10: "+billetes10);
-        System.out.println("Billetes de 5: "+billetes5);
+        if (dinero %  5!= 0) {
+            System.out.println("No múltiplo de 5");
+            sc.close();
+            return;
+        }
+        if (dinero==0){
+            System.out.println("no se admite el 0");
+        }
+        if (dinero<0){
+            System.out.println("el dinero no es negativo");
+        }else {
+            System.out.println("Billetes de 500: "+billetes500);
+            System.out.println("Billetes de 200: "+billetes200);
+            System.out.println("Billetes de 100: "+billetes100);
+            System.out.println("Billetes de 50: "+billetes50);
+            System.out.println("Billetes de 20: "+billetes20);
+            System.out.println("Billetes de 10: "+billetes10);
+            System.out.println("Billetes de 5: "+billetes5);
+        }
+
     }
 }
